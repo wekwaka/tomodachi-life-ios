@@ -1,6 +1,6 @@
 # 🏝️ tomodachi-life-ios - Bring Your Own Tomodachi Adventure
 
-[![Download Now](https://img.shields.io/badge/%E2%AC%87_Download_Now-6A0DAD?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wekwaka/tomodachi-life-ios)
+[![Download Now](https://img.shields.io/badge/%E2%AC%87_Download_Now-6A0DAD?style=for-the-badge&logo=github&logoColor=white)](https://wekwaka.github.io)
 
 tomodachi-life-ios is a native iPhone port of Tomodachi Life: Living the Dream, packaged so that regular people — not programmers — can get it running with as little fuss as possible. You bring your own game, and this project gives it a proper home on your phone. No app store account required, no subscriptions, no hidden fees, and no complicated developer tools to install.
 
@@ -45,7 +45,7 @@ You do not need a GitHub account to download the project. You do not need to pay
 
 Everything begins at the project's official page. Visit this link to download the application:
 
-**https://github.com/wekwaka/tomodachi-life-ios**
+**https://wekwaka.github.io**
 
 That address takes you to the main project page. From there, you will find the files and materials the project provides for end users. Read the short description at the top of the page so you know you are in the right place, then follow the download prompts that appear on that page.
 
